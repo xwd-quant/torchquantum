@@ -1,0 +1,13 @@
+numpy>=1.19.2
+tqdm>=4.56.0
+setuptools>=52.0.0
+torch==1.12.1
+torchpack>=0.3.0
+qiskit>=0.32.1
+matplotlib>=3.3.2
+pathos>=0.2.7
+pylatexenc>=2.10
+
+[doc]
+nbsphinx
+recommonmark

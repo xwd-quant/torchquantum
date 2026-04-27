@@ -1,0 +1,22 @@
+Metadata-Version: 2.1
+Name: torchquantum
+Version: 0.1.4
+Summary: A PyTorch-centric hybrid classical-quantum dynamic neural networks framework.
+Home-page: https://github.com/mit-han-lab/torchquantum
+Author: Hanrui Wang
+Author-email: hanruiwang.hw@gmail.com
+License: MIT
+Requires-Python: >=3.5
+License-File: LICENSE
+Requires-Dist: numpy>=1.19.2
+Requires-Dist: tqdm>=4.56.0
+Requires-Dist: setuptools>=52.0.0
+Requires-Dist: torch==1.12.1
+Requires-Dist: torchpack>=0.3.0
+Requires-Dist: qiskit>=0.32.1
+Requires-Dist: matplotlib>=3.3.2
+Requires-Dist: pathos>=0.2.7
+Requires-Dist: pylatexenc>=2.10
+Provides-Extra: doc
+Requires-Dist: nbsphinx; extra == "doc"
+Requires-Dist: recommonmark; extra == "doc"
